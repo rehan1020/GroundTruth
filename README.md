@@ -1,20 +1,37 @@
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+  <h1>🦸‍♂️ Community Hero</h1>
+  <p>A smart platform for community reporting and issue tracking, powered by AI.</p>
 </div>
 
-# Run and deploy your AI Studio app
+## Overview
+Community Hero is an application that allows users to report community issues (like potholes, graffiti, or maintenance needs) and view them on an interactive map. It uses Google's GenAI to process reports and features an automated pipeline to manage tasks and coordinate with authorities.
 
-This contains everything you need to run your app locally.
+## Features
+- **Interactive Map**: View reported issues geographically in your community.
+- **Report Form**: Easily submit new issues with relevant details.
+- **Authority Queue**: Track and manage issues assigned to relevant authorities.
+- **Dashboard**: Get an overview of all system statistics and analytics.
+- **AI Agent Pipeline**: Automated processing of reports using Google GenAI.
 
-View your app in AI Studio: https://ai.studio/apps/fd375c2a-f802-41c0-955e-e7886d8f3f83
+## Tech Stack
+- **Frontend**: React (Vite), Tailwind CSS, Lucide React, Recharts
+- **Backend/API**: Node.js, Express, Google GenAI SDK
+- **Maps Integration**: Google Maps API
 
 ## Run Locally
 
-**Prerequisites:**  Node.js
-
+**Prerequisites:** Node.js
 
 1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+   ```bash
+   npm install
+   ```
+2. Set up environment variables:
+   Copy `.env.example` to `.env` and add your Gemini API key (and Google Maps API key if required).
+   ```env
+   GEMINI_API_KEY=your_gemini_api_key_here
+   ```
 3. Run the app:
-   `npm run dev`
+   ```bash
+   npm run dev
+   ```
